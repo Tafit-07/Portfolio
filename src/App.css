@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap");
+
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Nerd Font";
+    src: url("./assets/fonts/SymbolsNerdFontMono-Regular.ttf")
+        format("truetype");
+}
+
+@theme {
+    --color-outline: var(--color-black);
+    --color-main: var(--color-blue);
+    --color-acc: var(--color-red);
+    --color-ter-red: #121a27;
+    --color-ter-green: #b5bd68;
+    --color-ter-yellow: #f0c674;
+    --color-ter-blue: #81a2be;
+    --color-ter-purple: #b294bb;
+    --color-ter-cyan: #8abeb7;
+    --color-ter-white: #c5c8c6;
+    --color-ter-black: #1f1f28;
+    --color-blue: #3463df;
+    --color-yellow: #edc850;
+    --color-red: #ec3c3c;
+    --color-white: #e7e7e7;
+    --color-gray: #cac8c9;
+    --color-black: #000;
+
+    --font-header: "hanken grotesk" !important;
+    --font-jetbrains: "JetBrains Mono" !important;
+    --font-icons: "Nerd Font" !important;
+    --shadow-glass: 0 0 32px #fff;
+    --text-header: clamp(2rem, 5vw, 3.75rem);
+    --text-title: clamp(3rem, 15vw, 6rem);
+    --animate-blink: blink 1.5s infinite steps(1, start);
+    --animate-scroll: scroll 25s linear infinite;
+    --animate-scroll-reverse: scroll-r 25s linear infinite;
+    @keyframes scroll-r {
+        0% {
+            transform: translateX(-50%);
+        }
+        100% {
+            transform: translateX(0%);
+        }
+    }
+    @keyframes scroll {
+        0% {
+            transform: translateX(0%);
+        }
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+    @keyframes blink {
+        100% {
+            opacity: 100%;
+        }
+        0%,
+        50% {
+            opacity: 0;
+        }
+    }
+}
+
+.nl {
+    font-variant-ligatures: none;
+}
+.outline-taf {
+    outline: 4px solid;
+}
+
+.ter-red {
+    color: var(--color-ter-red);
+}
+
+.ter-green {
+    color: var(--color-ter-green);
+}
+
+.ter-yellow {
+    color: var(--color-ter-yellow);
+}
+
+.ter-blue {
+    color: var(--color-ter-blue);
+}
+
+.ter-purple {
+    color: var(--color-ter-purple);
+}
+
+.ter-cyan {
+    color: var(--color-ter-cyan);
+}
+
+.ter-white {
+    color: var(--color-ter-white);
+}
+
+.ter-black {
+    color: var(--color-ter-black);
+}
+
+.h-dvh-n {
+    height: calc(100dvh - 40px);
+}
+
+* {
+    cursor:
+        url("/cursor/default.svg") 0 0,
+        auto;
+}
