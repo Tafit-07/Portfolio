@@ -7,7 +7,6 @@ import {
   SkillsContext,
 } from "../App";
 import { useContext } from "react";
-import { lilDevil } from "react-ascii-text";
 import CVProjects from "./CVProjects";
 
 export default function CVcomp() {
@@ -36,7 +35,7 @@ export default function CVcomp() {
             <div className="overflow-hidden select-none">
               <img src={TaFit} alt="TaFit" />
             </div>
-            <div className="pl-[1cm] p-2 outline-taf outline-outline bg-blue">
+            <div className="pl-[1cm] p-2 outline-taf outline-outline">
               <h3 className="text-xl font-black font-header">
                 {english ? "Details" : "Personalia"}
               </h3>
@@ -58,21 +57,19 @@ export default function CVcomp() {
                   Tijn.a.fit@gmail.com
                 </li>
                 <li>
-                  <span className="font-icons select-none"></span>{" "}
-                  {window.location.host}
+                  <span className="font-icons select-none"></span>{" "}
+                  {english ? "+31 06 29295973" : "06 29295973"}
                 </li>
-              </ul>
-            </div>
-            <div className="pl-[1cm] p-2 mt-1 outline-taf outline-outline bg-red">
-              <h3 className="text-xl font-black font-header">
-                {english ? "Education" : "Opleidingen"}
-              </h3>
-              <ul className="grid gap-1">
                 <li>
-                  MBO 4 - Bit Academy - Groningen (2024 -{" "}
-                  {english ? "present" : "heden"})
+                  <span className="font-icons select-none">󰌻</span>{" "}
+                  <a href="https://linkedin.com/in/tijn-fit">
+                    linkedin.com/in/tijn-fit
+                  </a>
                 </li>
-                <li>MAVO - Dr.Nassau College - Gieten (2020 - 2024)</li>
+                <li>
+                  <span className="font-icons select-none"></span>{" "}
+                  <a href="https://github.com/Tafit-07">github.com/Tafit-07</a>
+                </li>
               </ul>
             </div>
             <div className="pl-[1cm] p-2 mt-1 outline-taf outline-outline bg-[#fff]">
@@ -84,14 +81,16 @@ export default function CVcomp() {
               </h4>
               <ul className="grid gap-1">
                 <li>
-                  <span className="font-icons select-none"></span> Problem
-                  solving
+                  <span className="font-icons select-none"></span>{" "}
+                  {english ? "Problem solving" : "Probleemoplossend"}
                 </li>
                 <li>
-                  <span className="font-icons select-none">󰣁</span> Adaptability
+                  <span className="font-icons select-none">󰣁</span>{" "}
+                  {english ? "Adaptability" : "Flexibel"}
                 </li>
                 <li>
-                  <span className="font-icons select-none">󰏖</span> Organization
+                  <span className="font-icons select-none">󰏖</span>{" "}
+                  {english ? "Organization" : "Georganiseerd"}
                 </li>
               </ul>
               <h4 className="text-lg font-header font-black">
@@ -110,7 +109,7 @@ export default function CVcomp() {
                 })}
               </ul>
             </div>
-            <div className="pl-[1cm] p-2 mt-1 outline-taf outline-outline bg-yellow ">
+            <div className="pl-[1cm] p-2 mt-1 outline-taf outline-outline ">
               <h3 className="text-xl font-black font-header">
                 {english ? "Languages" : "Talen"}
               </h3>
@@ -128,12 +127,14 @@ export default function CVcomp() {
           </div>
         </div>
         <div className="col-span-8 ml-0.5">
-          <div className="flex w-full z-10 items-end px-[1cm] pt-[1cm] outline-taf bg-yellow outline-outline p-8">
-            <h2 className="text-7xl font-header font-black">
-              T<span className="text-main">.</span>A
-              <span className="text-main">.</span>Fit
+          <div className="flex flex-col w-full z-10 px-4 pt-[0.7cm] outline-taf bg-blue outline-outline p-[0.6cm] pt-[0.3cm]">
+            <h2 className="text-8xl font-header -mb-5 font-black">
+              T<span className="text-red">.</span>A
+              <span className="text-red">.</span>Fit
             </h2>
-            <sub>Front-end Developer</sub>
+            <sub className="font-black italic font-header text-2xl">
+              Front-end Developer
+            </sub>
           </div>
           <div className="flex flex-row-reverse h-full">
             <div className="flex flex-col mt-1 justify-between h-full outline-taf outline-outline w-[1cm] bg-[#fff] bottom-0">
@@ -144,30 +145,69 @@ export default function CVcomp() {
               </div>
             </div>
             <div>
-              <p className="p-2">
+              <p className="p-4 py-3">
                 {english
                   ? `I am a goal‑oriented and detail‑focused Web Development student with a strong interest in Front‑end development. I enjoy creating user‑friendly and visually appealing websites. I also love puzzling with code and discovering how software works behind the scenes. When building websites, I pay attention not only to the visual design but also to usability and the finer details. I am motivated to continue developing my technical skills and to keep challenging myself.`
                   : `Ik ben een doelgerichte en zorgvuldige student Web Developer met een interesse in Front-end development. Ik haal veel plezier uit het bouwen van gebruiksvriendelijke en visueel aantrekkelijke websites. Daarnaast vind ik het leuk om te puzzelen met code en te ontdekken hoe software precies werkt. Bij het bouwen van websites let ik niet alleen op het uiterlijk, maar ook op gebruiksvriendelijkheid en details. Ik ben gemotiveerd om mijn technische vaardigheden verder te ontwikkelen en mezelf te blijven uitdagen.`}
               </p>
-              <div className="outline-taf outline-outline bg-red p-1">
-                <h3 className="text-3xl font-header font-black">
+              <div className="outline-taf outline-outline bg-red px-4 p-1">
+                <h3 className="text-3xl font-header font-black flex items-center">
                   {english ? "Projects" : "Projecten"}
+                  <span className="text-lg">
+                    <span className="mx-2">-</span>
+                    {english ? "My favorites" : "Mijn favorieten"}
+                  </span>
                 </h3>
               </div>
               <CVProjects projects={projects}></CVProjects>
-              <div className="outline-taf outline-outline bg-blue mt-1 p-1">
+              <div className="outline-taf outline-outline bg-red mt-1 px-4 p-1">
+                <h3 className="text-3xl font-header font-black">
+                  {english ? "Education" : "Opleidingen"}
+                </h3>
+              </div>
+              <div className="p-4 py-3">
+                <ul className="grid gap-1">
+                  <li>
+                    <h4 className="font-header text-xl font-black">
+                      <span className="font-jetbrains">
+                        {"["}MBO 4{"]"}
+                      </span>{" "}
+                      Bit Academy
+                    </h4>
+                    <p className="text-lg">
+                      Groningen (2024 - {english ? "present" : "heden"})
+                    </p>
+                    <p className="">- Web development</p>
+                  </li>
+                  <li>
+                    <h4 className="text-xl font-header font-black">
+                      <span className="font-jetbrains">
+                        {"["}MAVO{"]"}
+                      </span>{" "}
+                      Dr. Nassau College
+                    </h4>
+                    <p className="text-xl">Gieten (2020 - 2024)</p>
+                    <p>
+                      - {english ? "" : "vakkenpaket: "}{" "}
+                      {english ? "" : "techniek"}
+                    </p>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="outline-taf outline-outline bg-red mt-1 px-4 p-1">
                 <h3 className="text-3xl font-header font-black">
                   {english ? "Work experience" : "Werkervaring"}
                 </h3>
               </div>
-              <div>
+              <div className="p-4 py-2">
                 <ul>
                   <li>
                     <h4 className="text-lg font-header font-black">
                       {english ? "Stocker" : "Vulploegmedewerker"} - (2022 -{" "}
                       {english ? "present" : "heden"})
                     </h4>
-                    <p>Action - Gieten</p>
+                    <p className="text-md font-bold">Action - Gieten</p>
                   </li>
                 </ul>
               </div>

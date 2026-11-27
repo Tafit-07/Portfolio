@@ -41,7 +41,7 @@ export default function Nav() {
             const current = window.location.pathname === element.to;
             return (
               <button
-                className={`p-2 transition flex font-semibold justify-between outline-taf ${current ? "bg-blue" : "first:bg-yellow"} uppercase first:mt-0 mt-[4px] active:z-30 active:bg-red`}
+                className={`p-2 cursor-pointer transition flex font-semibold justify-between outline-taf ${current ? "bg-blue" : "first:bg-yellow"} uppercase first:mt-0 mt-[4px] active:z-30 active:bg-red`}
                 key={i}
                 onClick={() => {
                   navigate(element.to);
@@ -63,7 +63,7 @@ export default function Nav() {
               onClick={() => {
                 navigate("/");
               }}
-              className="transition outline-outline bg-yellow outline-taf hover:bg-red  active:bg-red hover:z-10 p-2"
+              className="transition cursor-pointer outline-outline bg-yellow outline-taf hover:bg-red  active:bg-red hover:z-10 p-2"
             >
               <p className="font-black font-header">
                 Taf<span className="text-main">.</span>
@@ -77,10 +77,10 @@ export default function Nav() {
                   language.set("nl");
                 }
               }}
-              className="flex justify-center outline-taf outline-outline ml-1 bg-red px-2 items-center"
+              className="flex cursor-pointer justify-center outline-taf outline-outline ml-1 bg-red hover:bg-blue active:bg-blue transition px-2 items-center"
             >
-              <span className="font-icons mr-1 text-xl"></span>
-              <span className="uppercase">{language.is}</span>
+              <span className="font-icons select-none mr-1 text-xl">󰗊</span>
+              <span className="uppercase font-bold text-sm">{language.is}</span>
             </button>
           </div>
 
@@ -97,7 +97,7 @@ export default function Nav() {
                 setNavMenu(false);
               }
             }}
-            className={`md:hidden block p-2 relative transition ${navMenu ? "bg-red " : "bg-blue"} outline-taf hover:bg-yellow  active:bg-yellow hover:z-10`}
+            className={`md:hidden block cursor-pointer p-2 relative transition ${navMenu ? "bg-red " : "bg-blue"} outline-taf hover:bg-yellow  active:bg-yellow hover:z-10`}
           >
             [ <span className="font-icons"></span> ]
           </button>
@@ -106,7 +106,7 @@ export default function Nav() {
               const current = window.location.pathname === element.to;
               return (
                 <button
-                  className={`uppercase relative transition p-1 px-2 outline-taf hover:bg-red  active:bg-red hover:z-10 ml-[4px] outline-outline font-semibold h-full ${current ? " bg-blue z-10" : "first:bg-yellow"}`}
+                  className={`uppercase cursor-pointer relative transition p-1 px-2 outline-taf hover:bg-red  active:bg-red hover:z-10 ml-[4px] outline-outline font-semibold h-full ${current ? " bg-blue z-10" : "first:bg-yellow"}`}
                   key={i}
                   onClick={() => {
                     navigate(element.to);
@@ -116,7 +116,9 @@ export default function Nav() {
                     <div className="flex h-full mr-1 items-start text-lg">
                       {element.name}
                     </div>
-                    <div className={`flex text-[0.6rem] h-full items-end`}>
+                    <div
+                      className={`flex text-[0.6rem] select-none h-full items-end`}
+                    >
                       {i + 1 > 9 ? `${i + 1}` : `0${i + 1}`}
                     </div>
                   </div>

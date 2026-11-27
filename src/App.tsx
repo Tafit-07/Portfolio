@@ -48,6 +48,11 @@ export default function App() {
         {
           img: "./svelte_project.png",
           alt: { nl: "Lorem Picsum", en: "lorem picsum" },
+          name: { nl: "Overzicht", en: "Main view" },
+          description: {
+            nl: "In het overzicht zie ",
+            en: "lorem 12",
+          },
         },
       ],
       type: ["svelte", "javascript", "tailwind"],
@@ -59,23 +64,22 @@ export default function App() {
       },
     },
     {
-      title: { nl: "lorem ipsum 2 nl", en: "lorem ipsum 2 en" },
-      link: "#",
+      title: { nl: "Portfolio", en: "Portfolio" },
+      link: "https://github.com/Tafit-07/Portfolio",
       img: [
         {
-          img: "https://picsum.photos/600/400",
+          img: "./portfolio.png",
           alt: { nl: "Lorem Picsum", en: "lorem picsum" },
-        },
-        {
-          img: "https://picsum.photos/500/300",
-          alt: { nl: "Lorem Picsum", en: "lorem picsum" },
+          name: { nl: "Home pagina", en: "Home page" },
+          description: {
+            nl: "Op de home page vind je een korte beschriving van mijzelf met foto, Ook kun je hier mijn skills en contact gegevens vinden.",
+            en: "lorem12",
+          },
         },
       ],
-      type: ["html", "javascript", "css"],
+      type: ["react", "typescript", "tailwind"],
       text: {
-        nl: `Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto sapiente,
-       quam quo exercitationem, culpa blanditiis, animi consequatur
-           at vel ratione ipsum facere quibusdam et!`,
+        nl: `Op mijn portfolio-website vind je een compleet overzicht van mijn opleidingen, werkervaring en vaardigheden.`,
         en: `Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto sapiente,
             quam quo exercitationem, culpa blanditiis, animi consequatur
             at vel ratione ipsum facere quibusdam et!`,
@@ -88,6 +92,35 @@ export default function App() {
         {
           img: "https://picsum.photos/1600/900",
           alt: { nl: "Lorem Picsum", en: "lorem picsum" },
+          name: { nl: "foto 1", en: "photo 1" },
+          description: {
+            nl: `Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto sapiente,
+                      quam quo exercitationem, culpa blanditiis, animi consequatur
+                      at vel ratione ipsum facere quibusdam et!`,
+            en: "lorem",
+          },
+        },
+        {
+          img: "https://picsum.photos/800/500",
+          alt: { nl: "Lorem Picsum", en: "lorem picsum" },
+          name: { nl: "foto 2", en: "photo 2" },
+          description: {
+            nl: `Architecto sapiente,
+                      quam quo exercitationem, culpa blanditiis, animi consequatur
+                      at vel ratione ipsum facere quibusdam et! Lorem ipsum dolor sit amet consectetur adipisicing elit.`,
+            en: "lorem",
+          },
+        },
+        {
+          img: "https://picsum.photos/1920/1080",
+          alt: { nl: "Lorem Picsum", en: "lorem picsum" },
+          name: { nl: "foto 3", en: "photo 3" },
+          description: {
+            nl: `sit amet consectetur adipisicing elit. Architecto sapiente,
+                      quam quo exercitationem, culpa blanditiis, animi consequatur
+                      at vel ratione ipsum facere quibusdam et! Lorem ipsum dolor`,
+            en: "lorem",
+          },
         },
       ],
       type: ["html", "javascript", "tailwind"],

@@ -10,17 +10,20 @@ export default function Education() {
       <div className="p-2 text-dark flex">
         <div className="">
           <h2 className="font-black font-header text-header">
-            {english ? "Education (2024 - Now)" : "Educatie (2024 - Nu)"}
+            {english
+              ? "Education (2024 - present)"
+              : "Opleiding (2024 - heden)"}
           </h2>
+          <div>
+            <img className="py-4" src={BitAcademy} alt="" />
+          </div>
           <p className="">
+            {english ? `` : ``}
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam,
             omnis ipsa voluptas esse iusto inventore deserunt dignissimos sed
             fugit, eaque nostrum quasi. Minima corrupti tempora aliquam tempore
             earum saepe maiores.
           </p>
-        </div>
-        <div>
-          <img className="py-4" src={BitAcademy} alt="" />
         </div>
       </div>
     </section>

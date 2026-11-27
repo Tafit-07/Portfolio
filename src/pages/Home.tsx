@@ -1,21 +1,15 @@
 import TaFit from "../assets/TaFit.jpeg";
 import { useState, useEffect, useContext } from "react";
-import Carusel from "../components/Carusel";
-import Button from "../components/Button";
 import { useNavigate } from "react-router";
-import { useAsciiText, georgia11 } from "react-ascii-text";
-import { LangContext } from "../App";
+import { IconsContext, LangContext, SkillsContext } from "../App";
 
 export default function Home() {
   const [age, setAge] = useState(new Date());
   const navigate = useNavigate();
   const language = useContext(LangContext);
+  const skills = useContext(SkillsContext);
+  const icons = useContext(IconsContext);
   const english = language.is === "en";
-
-  const asciiTextRef = useAsciiText({
-    font: georgia11,
-    text: "Taf.",
-  });
 
   useEffect(() => {
     const now = new Date();
@@ -41,7 +35,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col w-full">
               <div className="flex">
-                <h1 className="text-title outline-taf md:mt-1 outline-outline w-fit p-4 font-header font-black">
+                <h1 className="text-title outline-taf md:mt-1 outline-outline w-fit px-4 md:py-4 font-header font-black">
                   <span className="flex">
                     Portfolio
                     <span className="select-none text-main">.</span>
@@ -49,9 +43,9 @@ export default function Home() {
                 </h1>
                 <div className="bg-blue w-full h-full outline-outline outline-taf"></div>
               </div>
-              <div className="hidden md:flex w-full">
+              <div className="hidden md:flex w-full outline-taf outline-outline">
                 <div className="bg-black w-full outline-taf mt-1 outline-outline"></div>
-                <p className="mt-1 outline-taf outline-outline p-4 bg-yellow">
+                <p className="mt-1 outline-taf outline-outline text-yellow p-2 bg-yellow">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit.
                   Temporibus odio sunt, fuga possimus quae voluptatem nesciunt
                   libero quam animi nostrum hic maxime quod et, sit placeat
@@ -78,14 +72,12 @@ export default function Home() {
           <div className="mt-px max-w-3xl md:border-l-4 border-outline">
             <div className="col-span-4 flex justify-center flex-col">
               <div className="flex justify-between">
-                <div className="bg-white w-1/2 outline-outline outline-taf mt-px">
+                <div className="bg-white w-1/2 outline-outline px-3 py-2 outline-taf mt-px">
                   <h2 className="font-header font-black text-header">
                     Tijn.A.Fit
                   </h2>
                   <p>
                     {english ? "Age" : "Leeftijd"}: {age.years}{" "}
-                    {english ? "Years" : "Jaar"}, {age.months}{" "}
-                    {english ? "Months" : "Maanden"}
                   </p>
                 </div>
                 <div className="w-1/2 outline-taf mt-px outline-outline">
@@ -96,7 +88,7 @@ export default function Home() {
                   />
                 </div>
               </div>
-              <p className="p-4 bg-yellow outline-taf outline-outline mt-px">
+              <p className="p-2 bg-yellow outline-taf outline-outline mt-px">
                 {english
                   ? `I am a goal‑oriented and detail‑focused Web Development student with a strong interest in Front‑end development. I enjoy creating user‑friendly and visually appealing websites. I also love puzzling with code and discovering how software works behind the scenes. When building websites, I pay attention not only to the visual design but also to usability and the finer details. I am motivated to continue developing my technical skills and to keep challenging myself.`
                   : `Ik ben een doelgerichte en zorgvuldige student Web Developer met een interesse in Front-end development. Ik haal veel plezier uit het bouwen van gebruiksvriendelijke en visueel aantrekkelijke websites. Daarnaast vind ik het leuk om te puzzelen met code en te ontdekken hoe software precies werkt. Bij het bouwen van websites let ik niet alleen op het uiterlijk, maar ook op gebruiksvriendelijkheid en details. Ik ben gemotiveerd om mijn technische vaardigheden verder te ontwikkelen en mezelf te blijven uitdagen.`}
@@ -107,10 +99,24 @@ export default function Home() {
       </section>
 
       <section className="md:pb-0 pb-10 md:pt-10 mt-1 top-0 outline-taf outline-outline bg-dark bg-white h-dvh snap-mandatory snap-start">
-        <h2 className="text-header font-black font-header">
-          My Skills
+        <h2 className="text-header font-black px-2 font-header">
+          {english ? `My Skills` : `Mijn Skills`}
           <span className="text-main">.</span>
         </h2>
+        <div className="px-2">
+          <ul>
+            {skills.map((skill, i) => {
+              return (
+                <li key={i}>
+                  <span className="font-icons select-none">
+                    {icons[skill].icon}{" "}
+                  </span>
+                  {icons[skill].name}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
       </section>
 
       <section className="h-dvh bg-white outline-taf outline-outline mt-1 snap-mandatory snap-start">
