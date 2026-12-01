@@ -44,8 +44,8 @@ export default function Home() {
                 <div className="bg-blue w-full h-full outline-outline outline-taf"></div>
               </div>
               <div className="hidden md:flex w-full outline-taf outline-outline">
-                <div className="bg-black w-full outline-taf mt-1 outline-outline"></div>
-                <p className="mt-1 outline-taf outline-outline text-yellow p-2 bg-yellow">
+                <div className="bg-black w-full outline-taf  outline-outline"></div>
+                <p className="outline-taf outline-outline text-yellow p-2 bg-yellow">
                   Lorem ipsum dolor sit amet consectetur adipisicing elit.
                   Temporibus odio sunt, fuga possimus quae voluptatem nesciunt
                   libero quam animi nostrum hic maxime quod et, sit placeat
@@ -115,6 +115,20 @@ export default function Home() {
                 </li>
               );
             })}
+          </ul>
+          <h3 className="font-black font-header text-sub-header">
+            {english ? "Languages" : "Talen"}
+            <span className="text-blue">.</span>
+          </h3>
+          <ul>
+            <li>
+              <span className="font-icons select-none">󰧱 </span>
+              {english ? "Dutch(native)" : "Nederlands(native)"}
+            </li>
+            <li>
+              <span className="font-icons select-none">󰡗 </span>
+              {english ? "English(professional)" : "Engels(professioneel)"}
+            </li>
           </ul>
         </div>
       </section>

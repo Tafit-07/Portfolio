@@ -1,5 +1,6 @@
 import { useContext, useState, useEffect } from "react";
 import { LangContext } from "../App";
+import Readme from "../components/Readme";
 
 export default function About() {
   const language = useContext(LangContext);
@@ -20,6 +21,13 @@ export default function About() {
         About<span className="text-main">.</span>
       </h2>
       <section>
+        <a
+          target="_blank"
+          className="px-2 italic transition before:decoration-0 before:content-[''] before:mr-1 before:select-none before:font-icons before:not-italic underline decoration-2 decoration-black/0 hover:decoration-blue"
+          href="https://github.com/Tafit-07/Portfolio"
+        >
+          github.com/Tafit-07/Portfolio
+        </a>
         <h3 className="font-black px-2 font-header text-sub-header">
           Design<span className="text-blue">.</span>
         </h3>
@@ -27,9 +35,9 @@ export default function About() {
           {english
             ? `For the design of the website I took inspiration from `
             : `Voor het design van de website heb ik inspirate gehaal uit `}
-
+          "
           <a
-            className="hover:text-blue transition"
+            className="decoration-2 transition underline decoration-black/0 hover:decoration-blue"
             target="_blank"
             href={
               english
@@ -37,9 +45,10 @@ export default function About() {
                 : `https://nl.wikipedia.org/wiki/De_Stijl`
             }
           >
-            "<span className="font-icons select-none">󰖬</span>-
-            <span className="italic">De Stijl</span>"
+            <span className="font-icons select-none">󰖬</span>-
+            <span className="italic">De Stijl</span>
           </a>
+          "
           {english
             ? `. The contradt of the colours is great for user experiance and accesibility`
             : `. Het contrast van de kleuren is goed voor user experience en accesibility`}
@@ -68,6 +77,13 @@ export default function About() {
             );
           })}
         </ul>
+        <h3 className="font-black px-2 font-header text-sub-header">
+          README
+          <span className="text-blue">.</span>md
+        </h3>
+        <div className="outline-taf outline-outline py-2">
+          <Readme></Readme>
+        </div>
       </section>
     </div>
   );

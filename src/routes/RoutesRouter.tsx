@@ -6,7 +6,6 @@ import CV from "../pages/CV";
 import Projects from "../pages/Projects";
 import Nav from "../components/Nav";
 import Timeline from "../pages/Timeline";
-import Loading from "../components/Loading";
 import About from "../pages/About";
 
 export default function RoutesRouter() {
@@ -32,7 +31,6 @@ export default function RoutesRouter() {
   return (
     <div id="top">
       <Nav></Nav>
-      {/*<Loading></Loading>*/}
       <Routes>
         {locationArray.map((element) => (
           <Route

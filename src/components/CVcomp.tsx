@@ -21,7 +21,7 @@ export default function CVcomp() {
   return (
     <div
       id="page"
-      className="bg-[#fff] overflow-hidden outline-4 scale-40 -my-80 md:-mx-40 md:scale-45 md:-my-60 lg:-mx-20 lg:scale-60 lg:-my-50 xl:mx-0 xl:scale-70 xl:-my-30 min-w-[21cm] min-h-[29.7cm] max-w-[21cm] max-h-[29.7cm]"
+      className="forced-color-adjust-none bg-[#fff] overflow-hidden outline-4 scale-40 -my-80 md:-mx-40 md:scale-45 md:-my-60 lg:-mx-20 lg:scale-60 lg:-my-50 xl:mx-0 xl:scale-70 xl:-my-30 min-w-[21cm] min-h-[29.7cm] max-w-[21cm] max-h-[29.7cm]"
     >
       <div className="absolute bottom-0 right-0 origin-bottom-right h-[1cm] rotate-90 translate-x-[-1cm] bg-blue outline-taf outline-outline w-fit text-nowrap flex justify-center items-center">
         <p className="text-[0.6rem] opacity-50 font-light p-2 px-[0.5cm]">

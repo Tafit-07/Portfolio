@@ -41,15 +41,15 @@ export default function Nav() {
             const current = window.location.pathname === element.to;
             return (
               <button
-                className={`p-2 cursor-pointer transition flex font-semibold justify-between outline-taf ${current ? "bg-blue" : "first:bg-yellow"} uppercase first:mt-0 mt-[4px] active:z-30 active:bg-red`}
+                className={`p-2 cursor-pointer transition flex font-semibold justify-between outline-taf ${current ? "bg-blue forced-colors:text-highlight z-20" : "first:bg-yellow z-10 forced-colors:text-link-text"} uppercase first:mt-0 mt-[4px] active:z-30 active:bg-red`}
                 key={i}
                 onClick={() => {
                   navigate(element.to);
                 }}
               >
-                <span>{current ? "{" : "["}</span>
+                <span className="select-none">{current ? "{" : "["}</span>
                 <span className="px-2">{element.name}</span>
-                <span>{current ? "}" : "]"}</span>
+                <span className="select-none">{current ? "}" : "]"}</span>
               </button>
             );
           })}
@@ -63,10 +63,13 @@ export default function Nav() {
               onClick={() => {
                 navigate("/");
               }}
-              className="transition cursor-pointer outline-outline bg-yellow outline-taf hover:bg-red  active:bg-red hover:z-10 p-2"
+              className="transition z-10 forced-colors:text-link-text cursor-pointer outline-outline bg-yellow outline-taf hover:bg-red  active:bg-red hover:z-10 p-2"
             >
               <p className="font-black font-header">
-                Taf<span className="text-main">.</span>
+                Taf
+                <span className="text-blue forced-colors:text-link-text">
+                  .
+                </span>
               </p>
             </button>
             <button
@@ -77,7 +80,7 @@ export default function Nav() {
                   language.set("nl");
                 }
               }}
-              className="flex cursor-pointer justify-center outline-taf outline-outline ml-1 bg-red hover:bg-blue active:bg-blue transition px-2 items-center"
+              className="flex cursor-pointer z-10 forced-colors:text-link-text justify-center outline-taf outline-outline ml-1 bg-red hover:bg-blue active:bg-blue transition px-2 items-center"
             >
               <span className="font-icons select-none mr-1 text-xl">󰗊</span>
               <span className="uppercase font-bold text-sm">{language.is}</span>
@@ -97,16 +100,16 @@ export default function Nav() {
                 setNavMenu(false);
               }
             }}
-            className={`md:hidden block cursor-pointer p-2 relative transition ${navMenu ? "bg-red " : "bg-blue"} outline-taf hover:bg-yellow  active:bg-yellow hover:z-10`}
+            className={`forced-colors:text-link-text md:hidden block cursor-pointer p-2 relative transition ${navMenu ? "bg-red " : "bg-blue"} outline-taf hover:bg-yellow  active:bg-yellow hover:z-10`}
           >
-            [ <span className="font-icons"></span> ]
+            <span className="font-icons select-none px-1"></span>
           </button>
           <div className="hidden md:block">
             {navElements.map((element, i) => {
               const current = window.location.pathname === element.to;
               return (
                 <button
-                  className={`uppercase cursor-pointer relative transition p-1 px-2 outline-taf hover:bg-red  active:bg-red hover:z-10 ml-[4px] outline-outline font-semibold h-full ${current ? " bg-blue z-10" : "first:bg-yellow"}`}
+                  className={`uppercase cursor-pointer relative transition p-1 px-2 outline-taf hover:bg-red  active:bg-red hover:z-10 ml-[4px] outline-outline font-semibold h-full ${current ? " bg-blue forced-colors:text-highlight z-20" : "first:bg-yellow forced-colors:text-link-text"}`}
                   key={i}
                   onClick={() => {
                     navigate(element.to);

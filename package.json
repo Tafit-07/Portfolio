@@ -11,13 +11,11 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
-    "moment": "^2.31.0",
     "react": "^19.2.8",
-    "react-ascii-text": "^0.0.6",
     "react-dom": "^19.2.8",
+    "react-markdown": "^10.1.0",
     "react-router": "^8.4.0",
-    "tailwindcss": "^4.3.3",
-    "typewriter-effect": "^3.3.0"
+    "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -80,7 +80,7 @@ export default function Timeline() {
                 </p>
               </div>
             </div>
-            <div className="outline-taf bg-yellow w-80 pb-2 mt-1 p-1 outline-outline">
+            <div className="outline-taf bg-yellow w-80 mt-1 p-1 outline-outline">
               <p className="text-sub-header font-header font-black">
                 {english ? `Chapters` : `Hoofdstukken`}
               </p>
@@ -88,8 +88,11 @@ export default function Timeline() {
                 {chapters.map((chapter, i) => {
                   return (
                     <li key={i} className="ml-4">
+                      <span className="select-none">
+                        {i > 9 ? `${i + 1}` : `0${i + 1}`}
+                      </span>
                       <button
-                        className="capitalize cursor-pointer transition underline decoration-2 decoration-black/0 hover:decoration-red px-2"
+                        className="forced-colors:text-link-text capitalize cursor-pointer transition underline decoration-2 decoration-black/0 hover:decoration-red px-2"
                         onClick={() => {
                           const scrollContainer =
                             document.getElementById("scroll-container");
@@ -103,9 +106,6 @@ export default function Timeline() {
                           });
                         }}
                       >
-                        <span className="select-none">
-                          {i > 9 ? `${i + 1}` : `0${i + 1}`}{" "}
-                        </span>
                         {english ? `${chapter.name.en}` : `${chapter.name.nl}`}
                       </button>
                     </li>
@@ -116,12 +116,12 @@ export default function Timeline() {
           </div>
         </div>
       </section>
-      <div className="fixed z-100 w-10 h-full bg-white outline-taf outline-outline right-0 top-0 h-dvh-n -mt-1 md:mt-11 flex justify-center items-center">
+      <div className="fixed z-10 w-10 h-full bg-white outline-taf outline-outline right-0 top-0 h-dvh-n -mt-1 md:mt-11 flex justify-center items-center">
         <div
           className={`text-light w-full flex flex-col justify-center items-end transition-transform`}
         >
           <button
-            className={`outline-taf cursor-pointer outline-outline flex justify-center items-center w-10 hover:bg-yellow active:bg-yellow transition-all ${currentChapter === -1 ? "bg-red aspect-1/2" : "bg-blue aspect-square"}`}
+            className={`outline-taf forced-colors:text-link-text z-10 cursor-pointer outline-outline flex justify-center items-center w-10 hover:bg-yellow active:bg-yellow transition-all ${currentChapter === -1 ? "bg-red aspect-1/2" : "bg-blue aspect-square"}`}
             onClick={() => {
               const scrollContainer =
                 document.getElementById("scroll-container");
@@ -148,7 +148,7 @@ export default function Timeline() {
                     behavior: "smooth",
                   });
                 }}
-                className={`outline-taf cursor-pointer outline-outline select-none flex justify-end hover:bg-yellow active:bg-yellow items-end p-1 mt-1 w-full transition-all ${currentChapter === i ? "bg-red aspect-1/2" : "aspect-square"}`}
+                className={`outline-taf forced-colors:text-link-text z-10 cursor-pointer outline-outline select-none flex justify-end hover:bg-yellow active:bg-yellow items-end p-1 mt-1 w-full transition-all ${currentChapter === i ? "bg-red aspect-1/2" : "aspect-square"}`}
                 key={i}
               >
                 {i + 1 > 9 ? `${i + 1}` : `0${i + 1}`}

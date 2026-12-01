@@ -66,7 +66,7 @@ export default function Timeline() {
                 </p>
               </div>
             </div>
-            <div className="outline-taf bg-yellow w-80 mt-1 pb-2 p-1 outline-outline">
+            <div className="outline-taf bg-yellow w-80 mt-1 p-1 outline-outline">
               <p className="text-sub-header font-header font-black">
                 {english ? `Projects` : `Projecten`}
               </p>
@@ -78,7 +78,7 @@ export default function Timeline() {
                         {i > 9 ? `${i + 1}` : `0${i + 1}`}
                       </span>
                       <button
-                        className="capitalize italic cursor-pointer transition underline decoration-2 decoration-black/0 hover:decoration-red px-2"
+                        className="forced-colors:text-link-text capitalize italic cursor-pointer transition underline decoration-2 decoration-black/0 hover:decoration-red px-2"
                         onClick={() => {
                           const scrollContainer =
                             document.getElementById("scroll-container");
@@ -104,12 +104,12 @@ export default function Timeline() {
           </div>
         </div>
       </section>
-      <div className="fixed z-100 w-10 h-full bg-white outline-taf outline-outline right-0 top-0 h-dvh-n -mt-1 md:mt-11 flex justify-center items-center">
+      <div className="fixed z-10 w-10 h-full bg-white outline-taf outline-outline right-0 top-0 h-dvh-n -mt-1 md:mt-11 flex justify-center items-center">
         <div
           className={`text-light w-full flex flex-col justify-center items-end transition-transform`}
         >
           <button
-            className={`outline-taf cursor-pointer select-none outline-outline flex justify-center items-center w-10 hover:bg-yellow active:bg-yellow transition-all ${currentChapter === -1 ? "bg-red aspect-1/2" : "bg-blue aspect-square"}`}
+            className={`forced-colors:text-link-text z-10 outline-taf cursor-pointer select-none outline-outline flex justify-center items-center w-10 hover:bg-yellow active:bg-yellow transition-all ${currentChapter === -1 ? "bg-red aspect-1/2" : "bg-blue aspect-square"}`}
             onClick={() => {
               const scrollContainer =
                 document.getElementById("scroll-container");
@@ -136,7 +136,7 @@ export default function Timeline() {
                     behavior: "smooth",
                   });
                 }}
-                className={`outline-taf cursor-pointer select-none outline-outline flex justify-end hover:bg-yellow active:bg-yellow items-end p-1 mt-1 w-full transition-all ${currentChapter === i ? "bg-red aspect-1/2" : "aspect-square"}`}
+                className={`forced-colors:text-link-text z-10 outline-taf cursor-pointer select-none outline-outline flex justify-end hover:bg-yellow active:bg-yellow items-end p-1 mt-1 w-full transition-all ${currentChapter === i ? "bg-red aspect-1/2" : "aspect-square"}`}
                 key={i}
               >
                 {i + 1 > 9 ? `${i + 1}` : `0${i + 1}`}

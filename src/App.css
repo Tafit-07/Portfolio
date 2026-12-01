@@ -12,6 +12,8 @@
     --color-outline: var(--color-black);
     --color-main: var(--color-blue);
     --color-acc: var(--color-red);
+    --color-link-text: linkText;
+    --color-highlight: highlight;
     --color-ter-red: #121a27;
     --color-ter-green: #b5bd68;
     --color-ter-yellow: #f0c674;
@@ -32,7 +34,9 @@
     --font-icons: "Nerd Font" !important;
     --shadow-glass: 0 0 32px #fff;
     --text-header: clamp(2rem, 5vw, 3.75rem);
-    --text-sub-header: clamp(1.5rem, 3vw, 3rem);
+    --text-sub-header: clamp(1.75rem, 3vw, 3rem);
+    --text-sub-sub-header: clamp(1.5rem, 2.75vw, 2.2rem);
+    --text-sub-sub-sub-header: clamp(1.25rem, 2.5vw, 2rem);
     --text-title: clamp(3rem, 15vw, 6rem);
     --animate-blink: blink 1.5s infinite steps(1, start);
     --animate-scroll: scroll 25s linear infinite;

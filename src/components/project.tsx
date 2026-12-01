@@ -61,7 +61,7 @@ export default function Project({ project }) {
             >
               <div className="flex  h-10 bg-white outline-taf outline-outline w-full justify-center">
                 <button
-                  className="aspect-square cursor-pointer select-none text-xl bg-white outline-taf outline-outline hover:bg-blue active:bg-blue transition"
+                  className="forced-colors:text-link-text z-10 aspect-square cursor-pointer select-none text-xl bg-white outline-taf outline-outline hover:bg-blue active:bg-blue transition"
                   onClick={() => {
                     showPrev();
                   }}
@@ -75,7 +75,7 @@ export default function Project({ project }) {
                       onClick={() => {
                         setImageIndex(i);
                       }}
-                      className={`${i === imageIndex ? "bg-red aspect-2/1" : "aspect-square"} cursor-pointer select-none flex justify-end items-end hover:bg-yellow items-end active:bg-yellow outline-outline outline-taf transition-all ml-1`}
+                      className={`${i === imageIndex ? "bg-red aspect-2/1" : "aspect-square"} forced-colors:text-link-text z-10 cursor-pointer select-none flex justify-end items-end hover:bg-yellow items-end active:bg-yellow outline-outline outline-taf transition-all ml-1`}
                     >
                       <span className="px-1">
                         {i + 1 < 10 ? `0${i + 1}` : `${i + 1}`}
@@ -84,7 +84,7 @@ export default function Project({ project }) {
                   );
                 })}
                 <button
-                  className="aspect-square cursor-pointer select-none text-xl bg-white ml-1 outline-taf outline-outline hover:bg-blue active:bg-blue transition"
+                  className="forced-colors:text-link-text z-10 aspect-square cursor-pointer select-none text-xl bg-white ml-1 outline-taf outline-outline hover:bg-blue active:bg-blue transition"
                   onClick={() => {
                     showNext();
                   }}

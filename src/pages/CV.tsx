@@ -31,7 +31,7 @@ export default function CV() {
             window.print();
           }}
         >
-          [ {english ? "Print/Download" : "Printen/Downloaden"} ]
+          {english ? "Print/Download" : "Printen/Downloaden"}
         </Button>
       </section>
       <div

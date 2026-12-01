@@ -11,7 +11,6 @@ export default function App() {
   const [language, setLang] = useState("en");
   const [icons] = useState({
     react: { icon: "󰜈", color: "ter-blue", name: "React" },
-    svelte: { icon: "", color: "ter-red", name: "Svelte" },
     typescript: { icon: "", color: "ter-cyan", name: "TypeScript" },
     javascript: { icon: "", color: "ter-yellow", name: "JavaScript" },
     css: { icon: "", color: "ter-cyan", name: "CSS" },
@@ -24,6 +23,7 @@ export default function App() {
     github: { icon: "󰊤", color: "ter-white", name: "GitHub" },
     mail: { icon: "󰇮", color: "ter-white", name: "E-mail" },
     figma: { icon: "", color: "ter-purple", name: "Figma" },
+    svelte: { icon: "", color: "ter-red", name: "Svelte" },
   });
 
   const [skillList] = useState([
