@@ -5,42 +5,46 @@
 ### Table of contents
 
 - [About this project](#about-this-project)
-- - [Built with](#built-with)
+  - [Build with](#build-with)
 - [Run locally](#run-locally)
-- - [Prerequisites](#prerequisites)
-- - [Install](#install)
+  - [Prerequisites](#prerequisites)
+  - [Install](#install)
 
 ## About this project
 
 ### Build with
 
 - React
-- vite
+- Vite
 - TypeScript
 - TailwindCSS
 
 ## Run Locally
 
+By following the following step you can install and run this project locally.
+
 ### Prerequisites
 
-Make sure you have [Node.js](https://nodejs.org/en/download) instaled.
+Make sure you have [Node.js](https://nodejs.org/en/download) installed.
 
 ### Install
 
 1 Clone repo
 
-```terminal
+```bash
 git clone https://github.com/Tafit-07/Portfolio.git
 ```
 
 2 Install packages
 
-```terminal
+```bash
 npm i
 ```
 
 3 Start command
 
-```terminal
+```bash
 npm run dev
 ```
+
+[Licence](#)

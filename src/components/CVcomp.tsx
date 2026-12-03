@@ -57,10 +57,6 @@ export default function CVcomp() {
                   Tijn.a.fit@gmail.com
                 </li>
                 <li>
-                  <span className="font-icons select-none"></span>{" "}
-                  {english ? "+31 06 29295973" : "06 29295973"}
-                </li>
-                <li>
                   <span className="font-icons select-none">󰌻</span>{" "}
                   <a href="https://linkedin.com/in/tijn-fit">
                     linkedin.com/in/tijn-fit

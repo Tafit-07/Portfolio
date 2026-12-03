@@ -18,7 +18,7 @@ export default function CodeBlock({ children, lang }) {
         <span className={`font-icons select-none`}>{copy ? "󰄬" : ""}</span>
       </button>
       <span className="select-none font-icons">
-        {lang === "terminal" ? " " : ""}
+        {lang === "bash" ? " " : ""}
       </span>
       <code className="">{children}</code>
     </pre>

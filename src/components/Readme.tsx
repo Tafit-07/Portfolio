@@ -126,7 +126,7 @@ export default function Readme() {
           },
           ul(props) {
             const { children } = props;
-            return <ul className="mx-2">{children}</ul>;
+            return <ul className="mx-4">{children}</ul>;
           },
           li(props) {
             const { children } = props;
@@ -137,8 +137,6 @@ export default function Readme() {
                   {children}
                 </li>
               );
-            } else if (children[1] != undefined) {
-              return <li>{children}</li>;
             } else {
               return (
                 <li className="w-fit">
